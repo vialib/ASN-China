@@ -1,5 +1,5 @@
 // ASN Information in China. (https://github.com/missuo/ASN-China) 
-// Last Updated: UTC 2026-12-15 12:29:39
+// Last Updated: UTC 2026-12-16 07:38:29
 // Made by Vincent, All rights reserved. 
 
 IP-ASN,24429 // Zhejiang Taobao Network Co.,Ltd
@@ -25,8 +25,8 @@ IP-ASN,24400 // Shanghai Mobile Communications Co.,Ltd.
 IP-ASN,142111 // Zhejiang Aiyun Network Technology Co Ltd
 IP-ASN,202782 // Yaoheng Digital (Shanghai) Technology Co., Ltd.
 IP-ASN,56040 // China Mobile communications corporation
-IP-ASN,146788 // China Broadcasting Network Co., Ltd
 IP-ASN,7497 // Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS)
+IP-ASN,146788 // China Broadcasting Network Co., Ltd
 IP-ASN,135426 // ZTE Corporation
 IP-ASN,137753 // Beijing Jingdong Shangke Information Technology Co. Ltd.
 IP-ASN,134578 // UNION FU WAH DIGITAL TECHNOLOGY LIMITED
@@ -35,24 +35,24 @@ IP-ASN,4842 // Tianhai InfoTech
 IP-ASN,146834 // SiChuan XunYou Network Technologe Limit, co
 IP-ASN,9929 // China Netcom Backbone
 IP-ASN,37963 // Hangzhou Alibaba Advertising Co.,Ltd.
+IP-ASN,213605 // Liu HaoRan
 IP-ASN,140633 // BILIBILI HK LIMITED
 IP-ASN,44421 // Yifu Yu
-IP-ASN,213605 // Liu HaoRan
 IP-ASN,45090 // Shenzhen Tencent Computer Systems Company Limited
 IP-ASN,24490 // Trans-Eurasia Information Network (TEIN2) - SG
 IP-ASN,23724 // IDC, China Telecommunications Corporation
+IP-ASN,137995 // Shuangyu Communications Technology Co., Limited
 IP-ASN,55990 // Huawei Cloud Service data center
 IP-ASN,4811 // China Telecom (Group)
-IP-ASN,137995 // Shuangyu Communications Technology Co., Limited
-IP-ASN,137718 // Beijing Volcano Engine Technology Co., Ltd.
 IP-ASN,55996 // CYPRESS TELECOM (CHINA) LIMITED
+IP-ASN,137718 // Beijing Volcano Engine Technology Co., Ltd.
 IP-ASN,38365 // Beijing Baidu Netcom Science and Technology Co., Ltd.
-IP-ASN,58466 // CHINANET Guangdong province network
 IP-ASN,209294 // Fan Zhang
+IP-ASN,58466 // CHINANET Guangdong province network
+IP-ASN,59045 // Guangzhou navigation information technology co., LTD
 IP-ASN,56046 // China Mobile communications corporation
 IP-ASN,24151 // China Internet Network Infomation Center
 IP-ASN,10212 // China Enterprise ICT Solutions Limited
-IP-ASN,59045 // Guangzhou navigation information technology co., LTD
 IP-ASN,24138 // China TieTong Telecommunications Corporation
 IP-ASN,136958 // China Unicom Guangdong IP network
 IP-ASN,59019 // Beijing Kingsoft Cloud Internet Technology Co., Ltd
@@ -62,7 +62,6 @@ IP-ASN,212237 // Changgong Zhang
 IP-ASN,134774 // CHINANET Guangdong province Shenzhen MAN network
 IP-ASN,45079 // GDS CHANGAN SERVICES Ltd.
 IP-ASN,24489 // Trans-Eurasia Information Network (TEIN2) - North
-IP-ASN,218985 // YU WANG
 IP-ASN,154648 // TermRat Network Limited
 IP-ASN,9814 // Beijing FibrLINK Networks Co.,Ltd.
 IP-ASN,63648 // Beijing Xiaoju Science and Technology Co., Ltd.
@@ -73,6 +72,7 @@ IP-ASN,55966 // Post Savings Bank of China Tower A, No.3
 IP-ASN,38345 // Internet Domain Name System Beijing Engineering Resrarch Center Ltd.
 IP-ASN,24444 // Shandong Mobile Communication Company Limited
 IP-ASN,23911 // China Next Generation Internet Beijing IX
+IP-ASN,218985 // YU WANG
 IP-ASN,17623 // China Unicom Shenzen network
 IP-ASN,139138 // Gopay Information Technology Co.,Ltd
 IP-ASN,137735 // China Construction Bank
@@ -86,6 +86,7 @@ IP-ASN,55992 // Beijing Qihu Technology Company Limited
 IP-ASN,24413 // 263 Shanghai Communications Ltd.
 IP-ASN,24409 // China Internet Network Infomation Center
 IP-ASN,24406 // China Internet Network Infomation Center
+IP-ASN,24133 // 21vianet(China) Inc.
 IP-ASN,23848 // Shenzhen Ping An Communication Technology Co.,Ltd
 IP-ASN,23844 // Beijing Guanghuan Xinwang Digital
 IP-ASN,23650 // AS Number for CHINANET jiangsu province backbone
@@ -112,7 +113,6 @@ IP-ASN,38381 // west wing no.157,dongsi west street Dongcheng, Beijing, China
 IP-ASN,38375 // GSGH security LLC
 IP-ASN,38019 // tianjin Mobile Communication Company Limited
 IP-ASN,37965 // Pacnet Business Solutions LTD
-IP-ASN,24133 // 21vianet(China) Inc.
 IP-ASN,204211 // Hangzhou Yingyun Network Technology Co., Ltd.
 IP-ASN,152672 // Aiyun (HK) Network
 IP-ASN,151397 // China Telecom
@@ -138,7 +138,6 @@ IP-ASN,56019 // Beijing ShuJuJia Technology Co., Ltd.
 IP-ASN,55960 // Beijing Guanghuan Xinwang Digital
 IP-ASN,55468 // China Radio International
 IP-ASN,4816 // China Telecom (Group)
-IP-ASN,45110 // Beijing Tian Wei Xin Tong technology corp. limited.
 IP-ASN,45075 // China Central Television
 IP-ASN,38255 // China Education and Research Network (CERNET)
 IP-ASN,24424 // Beijing Gu Xiang Information Technology Co.,Ltd.
@@ -203,6 +202,7 @@ IP-ASN,55982 // Changhong IT information Products CO.,LTD.
 IP-ASN,55956 // Magna Automotive Technology and Service(Shanghai)Co.,Ltd
 IP-ASN,4859 // The State Information Center of P.R.China
 IP-ASN,4611 // CNNIC member
+IP-ASN,45110 // Beijing Tian Wei Xin Tong technology corp. limited.
 IP-ASN,45083 // China UNICOM, Beijing Branch
 IP-ASN,45071 // No.8 Xing Guang 5th Street, Opto-Mechatronics Industrial Park
 IP-ASN,45062 // NetEase Building No.16 Ke Yun Road,
@@ -221,6 +221,7 @@ IP-ASN,24141 // Shanghai DMT Information Network cor.,LTD.
 IP-ASN,23852 // 17/FL, International Bank Center,
 IP-ASN,23841 // 6/F, No.3 Huatian Road, New Technology Industry Area
 IP-ASN,219300 // Yan Xiangdong
+IP-ASN,218668 // XU YINUO
 IP-ASN,214899 // Ye Liliang
 IP-ASN,214575 // Curious Universe (Chongqing) Technology Co., Ltd
 IP-ASN,213625 // Xuluo Chen
@@ -335,12 +336,11 @@ IP-ASN,24143 // Qingdao Cable TV Network Center
 IP-ASN,23851 // CHONGQING CNC BROADBAND NETWORKS CO.,LTD
 IP-ASN,23842 // Shenzhen Information and Network Center
 IP-ASN,218834 // Kaixiang Nie
-IP-ASN,218668 // XU YINUO
 IP-ASN,218515 // Shenfeng Chen
 IP-ASN,216224 // Tianjin Tianzhan Technology Co., Ltd.
+IP-ASN,215786 // Peng Wang
 IP-ASN,215502 // Xing Qingyu
 IP-ASN,214933 // Bingxin Liu
-IP-ASN,211843 // Nanjing Tiankai Information Technology Co.Ltd.
 IP-ASN,210041 // Licheng MAO
 IP-ASN,209300 // Wende Tan
 IP-ASN,204244 // Xuanchen Xiang
@@ -571,12 +571,12 @@ IP-ASN,23611 // CHINANET Gansu province network
 IP-ASN,219324 // LI GUOLIN
 IP-ASN,219278 // Beijing Ruihao Kai Yuan Technology Co., Ltd
 IP-ASN,218110 // KING HEI KWOK
-IP-ASN,215786 // Peng Wang
 IP-ASN,214439 // Zhuhai Xiyun Cloud Technology Co., Ltd.
 IP-ASN,213876 // Qiyuan Chen
 IP-ASN,213404 // Suzhou Yesong Information Technology Co., Ltd.
 IP-ASN,212371 // Huizhou HuiGu CloudTech Co., Ltd.
 IP-ASN,212164 // Jiaxian He
+IP-ASN,211843 // Nanjing Tiankai Information Technology Co.Ltd.
 IP-ASN,211265 // GUI JIANG
 IP-ASN,210634 // Suzhou Yesong Information Technology Co., Ltd.
 IP-ASN,209574 // Xiao Tan
@@ -725,7 +725,7 @@ IP-ASN,62230 // Jie Zheng
 IP-ASN,59265 // China telecom A?A?A? China Next Generation Internet
 IP-ASN,58828 // GUANGDONG RURAL CREDIT UNION
 IP-ASN,57330 // Sichuan Giraffe Technology Co., Ltd.
-IP-ASN,56004 // Information Center of Shanghai Municipal Education Commission
+IP-ASN,56004 // Shanghai Online Information Network Co.,Ltd
 IP-ASN,55641 // Changping District, Beijing
 IP-ASN,49904 // Xiaodong Qi
 IP-ASN,49575 // Dong Ran Yang
