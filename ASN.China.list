@@ -1,5 +1,5 @@
 // ASN Information in China. (https://github.com/missuo/ASN-China) 
-// Last Updated: UTC 2026-12-22 21:16:47
+// Last Updated: UTC 2026-12-23 21:08:04
 // Made by Vincent, All rights reserved. 
 
 IP-ASN,24429 // Zhejiang Taobao Network Co.,Ltd
@@ -34,13 +34,13 @@ IP-ASN,58879 // Shanghai ruisu network technology co.,LTD
 IP-ASN,4842 // Tianhai InfoTech
 IP-ASN,9929 // China Netcom Backbone
 IP-ASN,37963 // Hangzhou Alibaba Advertising Co.,Ltd.
+IP-ASN,140633 // BILIBILI HK LIMITED
 IP-ASN,45090 // Shenzhen Tencent Computer Systems Company Limited
 IP-ASN,44421 // Yifu Yu
 IP-ASN,213605 // Haoran Liu
-IP-ASN,140633 // BILIBILI HK LIMITED
+IP-ASN,137995 // Shuangyu Communications Technology Co., Limited
 IP-ASN,24490 // Trans-Eurasia Information Network (TEIN2) - SG
 IP-ASN,23724 // IDC, China Telecommunications Corporation
-IP-ASN,137995 // Shuangyu Communications Technology Co., Limited
 IP-ASN,55990 // Huawei Cloud Service data center
 IP-ASN,55996 // CYPRESS TELECOM (CHINA) LIMITED
 IP-ASN,4811 // China Telecom (Group)
@@ -53,16 +53,16 @@ IP-ASN,209294 // Fan Zhang
 IP-ASN,59045 // Guangzhou navigation information technology co., LTD
 IP-ASN,59019 // Beijing Kingsoft Cloud Internet Technology Co., Ltd
 IP-ASN,24151 // China Internet Network Infomation Center
+IP-ASN,218985 // YU WANG
 IP-ASN,10212 // China Enterprise ICT Solutions Limited
 IP-ASN,24138 // China TieTong Telecommunications Corporation
 IP-ASN,136958 // China Unicom Guangdong IP network
 IP-ASN,38283 // CHINANET SiChuan Telecom Internet Data Center
-IP-ASN,24489 // Trans-Eurasia Information Network (TEIN2) - North
-IP-ASN,218985 // YU WANG
 IP-ASN,212237 // Changgong Zhang
 IP-ASN,134774 // CHINANET Guangdong province Shenzhen MAN network
 IP-ASN,56041 // China Mobile communications corporation
 IP-ASN,45079 // GDS CHANGAN SERVICES Ltd.
+IP-ASN,24489 // Trans-Eurasia Information Network (TEIN2) - North
 IP-ASN,23911 // China Next Generation Internet Beijing IX
 IP-ASN,212532 // XIAO YANG WEN RUI
 IP-ASN,154648 // TermRat Network Limited
@@ -102,6 +102,7 @@ IP-ASN,137801 // AIPO Cloud (Guizhou) Technology Co., Ltd.
 IP-ASN,136237 // Shuangyu Communication Technology co.,Ltd.
 IP-ASN,135671 // RBB InfoTech
 IP-ASN,134773 // CHINANET Guangdong province Guangzhou MAN network
+IP-ASN,133219 // NewMedia Express Pte Ltd
 IP-ASN,131486 // Beijing Jingdong 360 Degree E-commerce Co., Ltd.
 IP-ASN,9812 // Oriental Cable Network Co., Ltd.
 IP-ASN,9394 // China TieTong Telecommunications Corporation
@@ -123,7 +124,6 @@ IP-ASN,139721 // HeFei
 IP-ASN,137746 // APNIC ASN block
 IP-ASN,136180 // Beijing Tiantexin Tech. Co., Ltd.
 IP-ASN,133475 // New York University ASN
-IP-ASN,133219 // NewMedia Express Pte Ltd
 IP-ASN,131574 // Beijing Haiyu Technology Co. Ltd..
 IP-ASN,63701 // Jishi Media Co ., Ltd.
 IP-ASN,63641 // Mega Vantage Information Consulting Co., Ltd.
@@ -241,6 +241,7 @@ IP-ASN,17789 // CNCGROUP IP network of ShangHai IDC
 IP-ASN,17739 // Shanghai Telecom Haplink Network Co., Ltd
 IP-ASN,17638 // ASN for TIANJIN Provincial Net of CT
 IP-ASN,155103 // Hunan Moming Network Technology Co., Ltd.
+IP-ASN,154402 // Fredyun Network
 IP-ASN,153725 // Tenonet (Hangzhou) Co Ltd
 IP-ASN,152092 // Henan Angran Cloud Computing Technology Co. Ltd
 IP-ASN,151302 // Hebei Sea Whale Technology Co. Ltd.
@@ -351,7 +352,6 @@ IP-ASN,17897 // asn for Heilongjiang Provincial Net of CT
 IP-ASN,17816 // China Unicom IP network China169 Guangdong province
 IP-ASN,17633 // ASN for Shandong Provincial Net of CT
 IP-ASN,155102 // Argsment Limited
-IP-ASN,154402 // Fredyun Network
 IP-ASN,154010 // NiuNiu IDC
 IP-ASN,153911 // DuoTu Cloud
 IP-ASN,153726 // Shanghai Huiduan Technology Co., LTD.
@@ -401,6 +401,7 @@ IP-ASN,139743 // Shen Zhen Shi Fang Technology Co., Limited
 IP-ASN,139462 // CHINANET Guizhou Yilong IDC
 IP-ASN,139220 // Sichuan Chuanxn IDC
 IP-ASN,139201 // Jiangxi Jiujiang IDC
+IP-ASN,139184 // China Central Depository & Clearing Co., Ltd.
 IP-ASN,139183 // Thomson Reuters (Beijing) Technology Development Co. Ltd
 IP-ASN,139178 // Rural Credit Banks Funds Clearing Center
 IP-ASN,139154 // Big Data Center Of Shandong Province
@@ -662,7 +663,6 @@ IP-ASN,139726 // Guangdong Yunjie Communication Co., Ltd.
 IP-ASN,139587 // China Telecom Henan Zhengzhou Shujugang IDC network
 IP-ASN,139266 // Guangzhou Tiansui Information Technology Co., Ltd.
 IP-ASN,139189 // Beijing Yu Jia Heng Tong Communications and Information Co., Ltd.
-IP-ASN,139184 // China Central Depository & Clearing Co., Ltd.
 IP-ASN,139180 // Shandong eshinton Network Technology Co., Ltd.
 IP-ASN,139172 // Hangzhou Woodnn Technology Co., Ltd.
 IP-ASN,139137 // Chinese Academy of Telecommunication Research
