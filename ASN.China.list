@@ -1,5 +1,5 @@
 // ASN Information in China. (https://github.com/missuo/ASN-China) 
-// Last Updated: UTC 2026-12-25 21:10:51
+// Last Updated: UTC 2026-12-26 19:58:31
 // Made by Vincent, All rights reserved. 
 
 IP-ASN,24429 // Zhejiang Taobao Network Co.,Ltd
@@ -28,14 +28,14 @@ IP-ASN,202782 // Yaoheng Digital (Shanghai) Technology Co., Ltd.
 IP-ASN,7497 // Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS)
 IP-ASN,146788 // China Broadcasting Network Co., Ltd
 IP-ASN,135426 // ZTE Corporation
-IP-ASN,4842 // Tianhai InfoTech
 IP-ASN,137753 // Beijing Jingdong Shangke Information Technology Co. Ltd.
 IP-ASN,134578 // UNION FU WAH DIGITAL TECHNOLOGY LIMITED
+IP-ASN,4842 // Tianhai InfoTech
 IP-ASN,58879 // Shanghai ruisu network technology co.,LTD
 IP-ASN,9929 // China Netcom Backbone
+IP-ASN,44421 // Yifu Yu
 IP-ASN,37963 // Hangzhou Alibaba Advertising Co.,Ltd.
 IP-ASN,45090 // Shenzhen Tencent Computer Systems Company Limited
-IP-ASN,44421 // Yifu Yu
 IP-ASN,213605 // Haoran Liu
 IP-ASN,140633 // BILIBILI HK LIMITED
 IP-ASN,137995 // Shuangyu Communications Technology Co., Limited
@@ -80,6 +80,7 @@ IP-ASN,24444 // Shandong Mobile Communication Company Limited
 IP-ASN,23848 // Shenzhen Ping An Communication Technology Co.,Ltd
 IP-ASN,17623 // China Unicom Shenzen network
 IP-ASN,17428 // 21Vianet.Co.,Ltd
+IP-ASN,133478 // Tencent Cloud Computing (Beijing) Co., Ltd
 IP-ASN,59078 // Yunify Technologies Inc.
 IP-ASN,58536 // CONAC (China Organizational Name Administration Center)
 IP-ASN,56012 // LGNET China
@@ -106,6 +107,7 @@ IP-ASN,131486 // Beijing Jingdong 360 Degree E-commerce Co., Ltd.
 IP-ASN,9812 // Oriental Cable Network Co., Ltd.
 IP-ASN,9394 // China TieTong Telecommunications Corporation
 IP-ASN,9308 // Abitcool(China) Inc.
+IP-ASN,63641 // Mega Vantage Information Consulting Co., Ltd.
 IP-ASN,63631 // Guangdong Cloudbase Technology Co., Ltd.
 IP-ASN,59074 // TAIKANG INSURANCE GROUP CO.,LTD.
 IP-ASN,58850 // Bloomberg Financial Information (Beijing) Co Ltd
@@ -122,10 +124,8 @@ IP-ASN,140726 // UNICOM AnHui province network
 IP-ASN,139721 // HeFei
 IP-ASN,137746 // APNIC ASN block
 IP-ASN,136180 // Beijing Tiantexin Tech. Co., Ltd.
-IP-ASN,133478 // Tencent Cloud Computing (Beijing) Co., Ltd
 IP-ASN,131574 // Beijing Haiyu Technology Co. Ltd..
 IP-ASN,63701 // Jishi Media Co ., Ltd.
-IP-ASN,63641 // Mega Vantage Information Consulting Co., Ltd.
 IP-ASN,63629 // Beijing Autohome imformation technology Co.,Ltd
 IP-ASN,63561 // China Electronics Technology Cyber Security Co.,LTD
 IP-ASN,59083 // Shanghai Kuanhui Tech. Co.,ltd
